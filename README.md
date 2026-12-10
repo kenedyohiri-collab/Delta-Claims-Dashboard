@@ -16,7 +16,7 @@ Delta helps an adjuster stay ahead of a heavy caseload. It ranks diary items so 
 
 ## Status
 
-The source code is being prepared for upload. Watch or star this repo to see it when it lands.
+Delta is in active development. The source code and a live demo will be published here.
 
 ## Built with
 
@@ -24,5 +24,6 @@ Plain HTML, CSS and JavaScript. No frameworks, no build step.
 
 ## Related projects
 
+- [Gridiron IQ](https://github.com/kenedyohiri-collab/gridiron-iq): NFL analytics dashboard with an automated data pipeline and ML projection model.
 - [ATLAS Workload Dashboard](https://github.com/kenedyohiri-collab/ATLAS-Workload-Dashboard): single-file triage and catch-up planner for claims adjusters.
 - [Investara](https://github.com/kenedyohiri-collab/Investara): offline paycheck, tax and budgeting app.
